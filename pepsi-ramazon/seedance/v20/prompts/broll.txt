@@ -1,6 +1,6 @@
 15 seconds of 10 cutaway shots from the middle of a Ramadan celebration in a modern Tashkent mahalla at blue hour: the square is packed with dozens of neighbours who have just checked their Pepsi codes on Paynet; people win, congratulate each other and give each other Pepsi. We are right inside the crowd.
 
-LOOK: candid handheld documentary, the camera pushed through the crowd by a person, light natural sway, quick moves from one moment to the next; nobody poses or looks into the lens. Every shot is layered: people passing close in front of the lens, the moment in the middle, a busy crowd behind — talking, laughing, hugging, drinking Pepsi. Warm and joyful, like a New Year night when the whole street comes out.
+LOOK: an operator walks through the crowd with a handheld camera and catches moments in passing — nothing waits for the camera, it all would happen anyway. Light natural sway, people cut by the edges of the frame, heads passing close in front of the lens. Every moment is a group of three to five people mid-conversation, never two people posed facing each other; behind them a busy crowd talks, laughs, hugs and drinks Pepsi. Warm and joyful, like a New Year night when the whole street comes out. Nobody poses or looks into the lens.
 
 RULES: hugs only between men or between women; men and women never hug or touch. Each person drinks from their own bottle; nobody clinks bottles. Many women and girls wear neat modern headscarves. No money in frame. Nobody sings.
 
@@ -8,16 +8,16 @@ ACTIVE REFERENCES
 @image1 — the mahalla square, houses and gates · @image2 — the Pepsi bottle with the yellow cap · @image3 — the plump uncle and the auntie · @image4 — the girl · @image5 — the young man in the green bomber · @image6 — a family of neighbours. Everyone matches his or her card 100%.
 
 SHOTS
-1 (0.0–1.5s) Two men shake hands firmly and pull each other into a shoulder hug, congratulating each other; the crowd moves behind them.
-2 (1.5–3.0s) The young man @image5 hands a Pepsi to an old neighbour, who laughs and pats his shoulder.
-3 (3.0–4.5s) Two women in headscarves show each other their phones, squeal with joy and hug.
-4 (4.5–6.0s) A kid weaves through the crowd handing Pepsi bottles from a crate to the grown-ups.
-5 (6.0–7.5s) The uncle @image3 gives the auntie a Pepsi; she claps and turns to show the next woman her phone.
-6 (7.5–9.0s) On a tapchan a grandfather takes a Pepsi from his granddaughter and kisses her forehead; neighbours chat around them.
-7 (9.0–10.5s) Three young men jump and cheer around one phone that has just shown a win.
-8 (10.5–12.0s) Over a gate a neighbour passes a pack of Pepsi to the family next door @image6, everyone laughing.
-9 (12.0–13.5s) The girl @image4 and her friend in a headscarf open their bottles and sip, laughing, people streaming past them.
-10 (13.5–15.0s) Two old men embrace, tea glasses in hand, kids running past their legs.
+1 (0.0–1.5s) A circle of four men congratulates one of them: handshakes, slaps on the back, one pulls him into a shoulder hug while another is still talking; the camera passes them.
+2 (1.5–3.0s) The young man @image5 hands Pepsi from a pack to three old neighbours on a bench, who laugh and pat his arm, one already opening his bottle.
+3 (3.0–4.5s) Four women in headscarves crowd around one phone, squeal at a win and hug each other in a bunch.
+4 (4.5–6.0s) A kid with a crate weaves through a group of grown-ups handing out Pepsi; three hands reach for bottles at once.
+5 (6.0–7.5s) The uncle and auntie @image3 with two other neighbours: the uncle passes Pepsi around, the auntie claps and shows her phone to the woman beside her.
+6 (7.5–9.0s) On a tapchan a grandfather, his granddaughter and two old friends: she gives him a Pepsi, he kisses her forehead, the friends laugh and keep talking.
+7 (9.0–10.5s) Five young men jump and cheer around one phone that has just shown a win.
+8 (10.5–12.0s) At a gate two families meet: a neighbour passes a pack of Pepsi over, kids grab bottles, the grown-ups laugh @image6.
+9 (12.0–13.5s) The girl @image4 with three friends in headscarves opens bottles and sips, all talking at once, people streaming past them.
+10 (13.5–15.0s) Three old men embrace one another with tea glasses in hand while kids run between their legs.
 
 LIGHTING
 Blue hour: warm window light, LED gate lamps and string lights. Keep this evening exposure in every shot: deep blue sky, deep shadows, light only from lamps and windows. Never brighten the image.
