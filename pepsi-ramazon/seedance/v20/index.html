@@ -35,7 +35,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:8px 10px;
 </style>
 </head><body><div class="w">
 <h1>Pepsi × Paynet × Kia — 30 секунд</h1><p class="m">Сюжет по аниматику v19 с правками заказчика. Основной способ — карточки персонажей, локаций и реквизита (как раньше), чтобы модель свободно двигала людей и камеру.</p>
-<nav><a href="#audio">Аудио</a><a href="#refs">Рефы + промт</a><a href="#anim">Аниматик как реф</a><a href="#time">Тайминг</a></nav>
+<nav><a href="#audio">Аудио</a><a href="#refs">Рефы + промт</a><a href="#door">Дверь 7 с</a><a href="#anim">Аниматик как реф</a><a href="#time">Тайминг</a></nav>
 <h2 id="audio">Аудио — 30,0 с (@audio1)</h2><ul class="a"><li><a href="https://d2ol7oe51mr4n9.cloudfront.net/user_3KsfkmN1lIucbVnUZZdSBDqSvMG/d0570b28-3336-49fa-88b9-38583c974811.mp3" target="_blank">pepsi_audio30_v2.mp3</a> — 0–2,6 тишина (сюда крики строчек 1–2 с улицы, записать отдельно) · 2,6–3,8 «Pepsi olib chiqing!» · с 3,85 песня с 3-й строчки. Лежит в медиатеке Higgsfield.</li></ul>
 <h2 id="refs">Рефы — 17 карточек</h2><p class="m">Загружать строго в этом порядке.</p><div class="grid">
 <a class="ref" href="../refs/C01_lead.jpg" download><img src="../refs/C01_lead.jpg" loading="lazy"><div><b>@image1</b>кудрявый, ведущий</div></a>
@@ -154,7 +154,32 @@ AUDIO
 
 OUTPUT
 16:9, 30 seconds, real-time speed, photoreal. Hard cuts only at the marked times. No subtitles, no captions, no on-screen text except the phone screens.</textarea><div class="row"><button type="button" onclick="cp(1,this)">Копировать промпт</button><a href="prompts/refs_v21.txt?v=2" target="_blank">открыть как текст</a></div></div>
-<h2 id="anim">Запасной вариант — аниматик как видео-реф</h2><p class="m">Если с карточками уйдёт от аниматика слишком далеко. Seedance: <a href="anim30_part1.mp4" download style="color:var(--y)">@video1 0–15 с</a> + <a href="anim30_part2.mp4" download style="color:var(--y)">@video2 15–30 с</a>. Happy Wan: <a href="anim30_ref.mp4" download style="color:var(--y)">@video1 30 с целиком</a>. Картинки: @image1 дойры, @image2 дойры в сцене, @image3–4 Paynet.</p><div class="grid">
+<h2 id="door">Сцена у двери · 7 с</h2><p class="m">Happy Wan · generate · 16:9 · 7 с · звук вкл · 10 картинок + <a href="https://d2ol7oe51mr4n9.cloudfront.net/user_3KsfkmN1lIucbVnUZZdSBDqSvMG/dcf18d4c-8285-432c-b548-9842a5b7288c.mp3" target="_blank" style="color:var(--y)">@audio1 pepsi_door_7s.mp3</a> (лежит в медиатеке Higgsfield).</p><div class="grid"><a class="ref" href="../refs/C01_lead.jpg" download><img src="../refs/C01_lead.jpg" loading="lazy"><div><b>@image1</b>кудрявый</div></a><a class="ref" href="../refs/C02_red.jpg" download><img src="../refs/C02_red.jpg" loading="lazy"><div><b>@image2</b>красная олимпийка</div></a><a class="ref" href="../refs/C03_varsity.jpg" download><img src="../refs/C03_varsity.jpg" loading="lazy"><div><b>@image3</b>варсити</div></a><a class="ref" href="../refs/C04_denim.jpg" download><img src="../refs/C04_denim.jpg" loading="lazy"><div><b>@image4</b>очки</div></a><a class="ref" href="../refs/C05_navy.jpg" download><img src="../refs/C05_navy.jpg" loading="lazy"><div><b>@image5</b>синий флис</div></a><a class="ref" href="../refs/C06_father.jpg" download><img src="../refs/C06_father.jpg" loading="lazy"><div><b>@image6</b>отец</div></a><a class="ref" href="../refs/L02_house.jpg" download><img src="../refs/L02_house.jpg" loading="lazy"><div><b>@image7</b>дом</div></a><a class="ref" href="../refs/L01_mahalla.jpg" download><img src="../refs/L01_mahalla.jpg" loading="lazy"><div><b>@image8</b>улица</div></a><a class="ref" href="../refs/P01b_doiras_pepsi_paynet.jpg" download><img src="../refs/P01b_doiras_pepsi_paynet.jpg" loading="lazy"><div><b>@image9</b>дойры</div></a><a class="ref" href="../refs/P02_pepsi_cap.jpg" download><img src="../refs/P02_pepsi_cap.jpg" loading="lazy"><div><b>@image10</b>бутылка/крышка</div></a></div><div class="part"><textarea class="pr" id="p9" readonly>7-second scene from a Ramadan commercial at the front door of a modern Tashkent house at blue hour: the father opens the door to five boys, reaches toward his pocket, and the boys show him that what they want is Pepsi — the cap and the code under it.
+
+LOOK: candid handheld documentary, the camera held by a person standing in the hallway, light natural sway; everyone keeps moving, nobody poses, freezes or looks into the lens. Shot / reverse-shot over the shoulders.
+
+RULES: no money anywhere in frame — the father&#x27;s hand only moves toward his pocket. The lead boy holds no bottle; the boys behind him each hold a Pepsi. The two boys at the back hold doiras from @image9 at shoulder height. Only the boys speak and sing; the father only reacts.
+
+ACTIVE REFERENCES
+@image1 — the curly lead boy · @image2 — the boy in the red track jacket · @image3 — the varsity-jacket boy · @image4 — the boy with glasses and a denim jacket · @image5 — the boy in the navy fleece. All 18, boyish faces, no facial hair; each matches his card 100%.
+@image6 — the father. @image7 — the house hallway and front door. @image8 — the mahalla street behind the boys.
+@image9 — the doiras: one yellow Pepsi-cap doira and one solid green Paynet-dot doira, no text on them. @image10 — the Pepsi bottle and its yellow cap; the inside of the cap carries a printed code.
+
+SHOTS
+1 (0.0–2.2s) Over the father&#x27;s shoulder from inside the hallway: he opens the door, his hand drifting toward his trouser pocket. On the step the curly lead @image1, empty-handed, smiles, waves his palm &quot;no, no&quot; and says to him: &#x27;Pepsi olib chiqing!&#x27; The other four stand close behind him, the string-lit street behind them.
+2 (2.2–3.7s) Same angle, the father&#x27;s point of view: the boy in the red track jacket @image2 leans out from behind the lead&#x27;s shoulder on the right side of the frame, lifts a Pepsi bottle toward the father, taps its yellow cap with a finger and sings: &#x27;Pepsining qopqog&#x27;i bor.&#x27;
+3 (3.7–4.2s) Reverse shot over the boys&#x27; shoulders: the father&#x27;s face, eyebrows up, a half-smile starting.
+4 (4.2–6.5s) Back to the father&#x27;s point of view: the boy with glasses @image4 leans out from behind the lead&#x27;s shoulder on the left side of the frame, unscrews the yellow cap and holds its inside right up to the lens — close-up, the printed code sharp — singing: &#x27;Qopqoq ostida kodi bor.&#x27; Behind him the varsity-jacket boy @image3 and the navy-fleece boy @image5 strike their doiras.
+5 (6.5–7.0s) Focus pulls from the cap to the two drummers behind, who start to bounce on the beat.
+
+LIGHTING
+Warm hallway lamp on the father&#x27;s back; outside blue hour, warm gate lamps and string lights on the boys. Keep this evening exposure: deep blue sky, deep shadows, light only from lamps. Never brighten the image.
+
+AUDIO
+@audio1: 0–1.0s door and room sound; 1.0–2.2s the lead&#x27;s line &#x27;Pepsi olib chiqing!&#x27;; from 2.25s the song — the red-jacket boy lip-syncs &#x27;Pepsining qopqog&#x27;i bor&#x27; (2.25–3.7s), the boy with glasses lip-syncs &#x27;Qopqoq ostida kodi bor&#x27; (4.2–6.5s).
+
+OUTPUT
+16:9, 7 seconds, real-time speed, photoreal. Hard cuts only at the marked times. No subtitles, no captions, no on-screen text.</textarea><div class="row"><button type="button" onclick="cp(9,this)">Копировать промпт</button><a href="prompts/door_hw.txt" target="_blank">открыть как текст</a></div></div><h2 id="anim">Запасной вариант — аниматик как видео-реф</h2><p class="m">Если с карточками уйдёт от аниматика слишком далеко. Seedance: <a href="anim30_part1.mp4" download style="color:var(--y)">@video1 0–15 с</a> + <a href="anim30_part2.mp4" download style="color:var(--y)">@video2 15–30 с</a>. Happy Wan: <a href="anim30_ref.mp4" download style="color:var(--y)">@video1 30 с целиком</a>. Картинки: @image1 дойры, @image2 дойры в сцене, @image3–4 Paynet.</p><div class="grid">
 <a class="ref" href="../refs/P01b_doiras_pepsi_paynet.jpg" download><img src="../refs/P01b_doiras_pepsi_paynet.jpg" loading="lazy"><div><b>@image1</b>дойры</div></a>
 <a class="ref" href="../refs/P01c_doiras_in_scene.jpg" download><img src="../refs/P01c_doiras_in_scene.jpg" loading="lazy"><div><b>@image2</b>дойры в сцене</div></a>
 <a class="ref" href="../refs/P03_paynet_code.jpg" download><img src="../refs/P03_paynet_code.jpg" loading="lazy"><div><b>@image3</b>Paynet код</div></a>
